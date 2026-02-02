@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Google Review Reply Generator | Free AI Tool</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Generate professional Google review replies in seconds. Perfect for restaurants, hotels, services and local businesses." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app">
+
+    <!-- HERO -->
+    <header>
+      <h1>Google Review Reply Generator</h1>
+      <p>Generate professional, polite responses to customer reviews in seconds.</p>
+    </header>
+
+    <!-- APP -->
+    <main class="form">
+
+      <textarea
+        id="review"
+        rows="5"
+        placeholder="Paste the customer review here..."
+      ></textarea>
+
+      <select id="businessType">
+        <option value="">Select business type</option>
+        <option>Restaurant</option>
+        <option>Hotel</option>
+        <option>E-commerce</option>
+        <option>Service Business</option>
+        <option>Healthcare</option>
+        <option>Beauty / Salon</option>
+        <option>Automotive</option>
+      </select>
+
+      <select id="tone">
+        <option value="">Select reply tone</option>
+        <option>Professional</option>
+        <option>Friendly</option>
+        <option>Formal</option>
+        <option>Casual</option>
+        <option>Apologetic</option>
+      </select>
+
+      <button id="generateBtn">
+        Generate Reply
+      </button>
+
+      <div id="output" class="output">
+        Generated reply will appear here...
+      </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      © 2026 ReviewReply.ai — Free SaaS Tool
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
